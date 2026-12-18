@@ -1,10 +1,13 @@
 /* EDITE AQUI: "id" é o código do vídeo no YouTube (o que vem depois de v= no link).
    Para adicionar um projeto, copie uma linha. */
 var VIDEOS = [
-  { id: "COLE_O_ID_AQUI", titulo: "Quase Terapia #01: livros e torta de limão", info: "Bruto de 1h para 3 min" },
-  { id: "COLE_O_ID_AQUI", titulo: "Quase Terapia: guioza e viagem", info: "Bruto de 1h para 3 min" },
-  { id: "COLE_O_ID_AQUI", titulo: "Projeto 3", info: "Descrição curta" }
+  { id: "wbhDJNDiOWg", titulo: "NOWAY: Respondendo Comentários", info: "Edição completa com decupagem, zoons, legendas e efeitos especiais para dar mais dinâmica ao vídeo" },
+  { id: "Uvar1esuNI0", titulo: "NOWAY: Blackfriday", info: "Edição completa com decupagem, zoons, legendas e efeitos especiais para dar mais dinâmica ao vídeo" },
+  { id: "w-PrgGH4U2w", titulo: "BEST FINISH AUTOBODY", info: "Trabalho completo de edição realizado para uma empresa Americana de reparo automotivo" },
+  { id: "wRrCIdrgeNM", titulo: "BRUNO MONTEZE - CARBOIDRATOS", info: "Esse projeto veio de uma edição de vídeo longo com +2h de arquivo bruto no qual foi trasnformado em um vlog completo de 30 minutos para o YouTube com mais 3 Shorts " },
+  { id: "ZznUMM_G4uQ", titulo: "SANKOFA BISTRÔ", info: "Captação e edição de imagens realizada para o restaurante SANKOFA BISTRÔ" }
 ];
+
 
 var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var player = document.getElementById("player");
